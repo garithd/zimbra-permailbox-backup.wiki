@@ -1,7 +1,7 @@
 # Python Library Requirements:
 os, sys, getopt, ldap, subprocess, datetime, time, re, shutil, urllib2, pynsca, requests, logging
 
-All should apt-get installable except for pynsca which used for Nagios passive checks. You can grab that here -> https://github.com/djmitche/pynsca.
+All should apt-get installable except for pynsca which is used for Nagios passive checks. You can grab that here -> https://github.com/djmitche/pynsca.
 
 # Configuration
 
