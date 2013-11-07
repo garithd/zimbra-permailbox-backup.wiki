@@ -12,12 +12,13 @@ At the top of zimbra_permailbox_backup.py there is a configuration section. You 
 3. "mailbackuptopdir" which is where all your backups will live.
 
 
-`## LDAP Auth`
-`auths= {
+`
+## LDAP Auth
+auths= {
         # eg. "mailserver.example.com":"ldapsecret",
         "FQDN_OF_MAILSERVER_1":"PASSWORD",
         "FQDN_OF_MAILSERVER_2":"PASSWORD"
-}`
+}
 
 ## Zimbra admin login. Login for https://mailserver.example.com:7071
 zimbraauths= {
@@ -40,5 +41,6 @@ service="mailbox_backups"
 mailbackuptopdir="/mailbackups/"
 
 ## Logfile. Add to logrotate?
-logfile='/var/log/zimbra_permailbox_backup.log'`
+logfile='/var/log/zimbra_permailbox_backup.log'
+`
 
