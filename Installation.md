@@ -13,11 +13,11 @@ At the top of zimbra_permailbox_backup.py there is a configuration section. You 
 
 
 `## LDAP Auth`
-auths= {
+`auths= {
         # eg. "mailserver.example.com":"ldapsecret",
         "FQDN_OF_MAILSERVER_1":"PASSWORD",
         "FQDN_OF_MAILSERVER_2":"PASSWORD"
-}
+}`
 
 ## Zimbra admin login. Login for https://mailserver.example.com:7071
 zimbraauths= {
