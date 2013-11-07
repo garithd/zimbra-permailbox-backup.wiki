@@ -4,7 +4,7 @@ A Zimbra backup and restore per mailbox python script.
 
 # Backup each mailbox local to specified server using Zimbra ldap server to grab list of accounts.
 # Backup all mailboxes in same fashion in one go.
-# Report to Nagios via NSCA.
+# Report to Nagios via NSCA for full backups.
 # Restore all accounts or single account.
 # List all backups for single account.
 # Backups are kept for certain period. 6 monthly's, 4 weekly's, 7 daily's
