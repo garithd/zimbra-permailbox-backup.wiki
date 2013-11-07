@@ -2,3 +2,5 @@ Credit goes to:
 
 * [https://github.com/djmitche/pynsca pynsca]
 * [http://code.activestate.com/recipes/546512-creating-a-single-instance-application-linux-versi/ single_instance.py]
+
+And also thanks goes to many folk from [http://stackoverflow.com http://stackoverflow.com].
