@@ -12,7 +12,7 @@ All should apt-get installable except for pynsca which is used for Nagios passiv
 At the top of zimbra_permailbox_backup.py there is a configuration section. You will need to configure:
 
 * "auths" which is the ldap configuration (su - zimbra -c 'zmlocalconfig -s | grep ldap_root_password')
-* "zimbraauths" which is the login for the admin frontend. ie. https://mailserver.example.com:7071
+* "zimbraauths" which is the login for the admin frontend. eg. https://mailserver.example.com:7071
 * "mailbackuptopdir" which is where all your backups will live.
 
 
