@@ -11,4 +11,4 @@ A Zimbra backup and restore per mailbox python script.
 
 * [https://github.com/garithd/zimbra-permailbox-backup/wiki/Installation Installation]
 * [https://github.com/garithd/zimbra-permailbox-backup/wiki/Credits Credits]
-* [mailto:garithd@gmail.com Contact]
+* Contact: garithd@gmail.com
