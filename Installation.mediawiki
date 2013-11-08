@@ -1,3 +1,7 @@
+== Download ==
+
+[https://github.com/garithd/zimbra-permailbox-backup/raw/master/zimbra_permailbox_backup.py Raw Script]
+
 == Python Library Requirements ==
 os, sys, getopt, ldap, subprocess, datetime, time, re, shutil, urllib2, pynsca, requests, logging
 
