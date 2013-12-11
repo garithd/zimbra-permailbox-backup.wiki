@@ -1,6 +1,10 @@
-== Download ==
+== Download/Install ==
 
-git clone https://github.com/garithd/zimbra-permailbox-backup.git
+ git clone https://github.com/garithd/zimbra-permailbox-backup.git
+ cd zimbra-permailbox-backup
+ cp zimbra_permailbox_backup.conf /etc
+ cp zimbra_permailbox_backup.py /usr/local/bin/
+ chmod +x /usr/local/bin/zimbra_permailbox_backup.py
 
 == Python Library Requirements ==
 * os
@@ -23,4 +27,15 @@ All should apt-get installable except for pynsca which is used for Nagios passiv
 
 == Configuration ==
 
-Copy/Move zimbra_permailbox_backup.conf to /etc and edit to your liking.
+Edit /etc/zimbra_permailbox_backup.conf to your liking.
+
+== Using ==
+
+* Backup all mailboxes of site1.domain.com
+ /usr/local/bin/zimbra_permailbox_backup.py -b all -s site1.domain.com
+* Backup all mailboxes of site1.domain.com and report to nagios
+ /usr/local/bin/zimbra_permailbox_backup.py -b all -s site1.domain.com -z
+* List all backups of user bob@domain.com
+ /usr/local/bin/zimbra_permailbox_backup.py -r bob@domain.com -d list -s site1.domain.com
+* Restore account bob@domain.com to bobrestore@domain.com for 20130905
+ /usr/local/bin/zimbra_permailbox_backup.py -r bob@domain.com -t bobrestore@domain.com -d 20130905 -s site1.domain.com
