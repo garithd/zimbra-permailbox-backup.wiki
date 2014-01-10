@@ -23,7 +23,12 @@
 * mmap
 * ConfigParser
 
-All should apt-get installable except for pynsca which is used for Nagios passive checks. You can grab that here -> https://github.com/djmitche/pynsca
+All should apt-get installable except for pynsca (https://github.com/djmitche/pynsca) which is used for Nagios passive checks.
+
+ apt-get install python-ldap python-requests python-setuptools
+ git clone https://github.com/djmitche/pynsca.git
+ cd pynsca
+ python setup.py install
 
 == Configuration ==
 
